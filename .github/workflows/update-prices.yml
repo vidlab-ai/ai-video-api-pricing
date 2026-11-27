@@ -1,0 +1,42 @@
+name: Update AI Video API Prices
+
+on:
+  schedule:
+    # Run daily at 13:00 UTC (08:00 EST / 09:00 EDT)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync prices from vidlab.ai/ai-video-api-price-index.csv
+        run: node scripts/sync_prices.mjs
+
+      - name: Commit updated price data if changed
+        run: |
+          if git diff --quiet data/prices.csv data/prices.json README.md; then
+            echo "No price changes detected."
+            exit 0
+          fi
+          git config user.name "vidlab-price-bot"
+          git config user.email "bot@vidlab.ai"
+          git add data/prices.csv data/prices.json README.md
+          DATE=$(date -u +%Y-%m-%d)
+          git commit -m "chore(prices): sync verified AI video API price index (${DATE})"
+          git push
