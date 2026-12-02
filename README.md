@@ -59,86 +59,56 @@
 Every row below is generated directly from [`data/prices.csv`](data/prices.csv) and [`data/prices.json`](data/prices.json) by [`scripts/sync_prices.mjs`](scripts/sync_prices.mjs).
 
 <!-- PRICE_TABLE:START -->
-_Last synced: **2026-11-27** · 23 models · 9 platforms · 325 verified price points · [Live CSV](https://vidlab.ai/ai-video-api-price-index.csv)_
+_Last synced: **2026-11-02** · 16 models · 6 platforms · 162 verified price points · [Live CSV](https://vidlab.ai/ai-video-api-price-index.csv)_
 
 | Model | Card | Setting | VidLab | Lowest Other Platform | Highest Listed | Source / Checked |
 | --- | --- | --- | ---: | --- | --- | --- |
-| `seedance-2.5` (Seedance 2.5) | text-to-video | `480p` | **$0.09/s** | Sume ($0.0977/s) | Fal ($0.2205/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.5` (Seedance 2.5) | text-to-video | `720p` | **$0.21/s** | Sume ($0.2197/s) | Fal ($0.473/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.5` (Seedance 2.5) | text-to-video | `1080p` | **$0.52/s** | Sume ($0.5402/s) | Fal ($1.164/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.5` (Seedance 2.5) | reference-video | `480p` | **$0.059/s** | Kie ($0.085/s) | Fal ($0.2205/s) | [Source](https://kie.ai/seedance-2-5) (2026-11-27) |
-| `seedance-2.5` (Seedance 2.5) | reference-video | `720p` | **$0.15/s** | Kie ($0.19/s) | Fal ($0.473/s) | [Source](https://kie.ai/seedance-2-5) (2026-11-27) |
-| `seedance-2.5` (Seedance 2.5) | reference-video | `1080p` | **$0.34/s** | Kie ($0.475/s) | Fal ($1.164/s) | [Source](https://kie.ai/seedance-2-5) (2026-11-27) |
-| `seedance-2.5-flash` (Seedance 2.5 Flash) | text-to-video | `480p` | **$0.085/s** | Kie ($0.0925/s) | Fal ($0.1345/s) | [Source](https://kie.ai/seedance-2-5-flash) (2026-11-27) |
-| `seedance-2.5-flash` (Seedance 2.5 Flash) | text-to-video | `720p` | **$0.185/s** | Kie ($0.205/s) | Fal ($0.3024/s) | [Source](https://kie.ai/seedance-2-5-flash) (2026-11-27) |
-| `seedance-2.5-flash` (Seedance 2.5 Flash) | reference-video | `480p` | **$0.053/s** | Kie ($0.0575/s) | Kie ($0.0575/s) | [Source](https://kie.ai/seedance-2-5-flash) (2026-11-27) |
-| `seedance-2.5-flash` (Seedance 2.5 Flash) | reference-video | `720p` | **$0.109/s** | Kie ($0.1275/s) | Fal ($0.1857/s) | [Source](https://kie.ai/seedance-2-5-flash) (2026-11-27) |
-| `veo-3.1` (Veo 3.1) | text-to-video | `720p` | **$0.20/s** | Fal ($0.20/s) | Sunra ($0.20/s) | [Source](https://fal.ai/models/fal-ai/veo3.1) (2026-11-27) |
-| `veo-3.1` (Veo 3.1) | text-to-video | `720p+audio` | **$0.40/s** | Fal ($0.40/s) | Sunra ($0.40/s) | [Source](https://fal.ai/models/fal-ai/veo3.1) (2026-11-27) |
-| `veo-3.1` (Veo 3.1) | text-to-video | `1080p` | **$0.20/s** | Fal ($0.20/s) | Sunra ($0.20/s) | [Source](https://fal.ai/models/fal-ai/veo3.1) (2026-11-27) |
-| `veo-3.1` (Veo 3.1) | text-to-video | `1080p+audio` | **$0.40/s** | Fal ($0.40/s) | Sunra ($0.40/s) | [Source](https://fal.ai/models/fal-ai/veo3.1) (2026-11-27) |
-| `veo-3.1` (Veo 3.1) | text-to-video | `4k` | **$0.40/s** | Fal ($0.40/s) | Sunra ($0.40/s) | [Source](https://fal.ai/models/fal-ai/veo3.1) (2026-11-27) |
-| `veo-3.1` (Veo 3.1) | text-to-video | `4k+audio` | **$0.58/s** | Fal ($0.60/s) | Sunra ($0.60/s) | [Source](https://fal.ai/models/fal-ai/veo3.1) (2026-11-27) |
-| `veo-3.1-fast` (Veo 3.1 Fast) | text-to-video | `720p` | **$0.08/s** | Google Vertex AI ($0.08/s) | Runway ($0.10/s) | [Source](https://cloud.google.com/vertex-ai/generative-ai/pricing) (2026-11-27) |
-| `veo-3.1-fast` (Veo 3.1 Fast) | text-to-video | `720p+audio` | **$0.10/s** | Google Vertex AI ($0.10/s) | Runway ($0.15/s) | [Source](https://cloud.google.com/vertex-ai/generative-ai/pricing) (2026-11-27) |
-| `veo-3.1-fast` (Veo 3.1 Fast) | text-to-video | `1080p` | **$0.10/s** | Fal ($0.10/s) | Sunra ($0.10/s) | [Source](https://fal.ai/models/fal-ai/veo3.1/fast) (2026-11-27) |
-| `veo-3.1-fast` (Veo 3.1 Fast) | text-to-video | `1080p+audio` | **$0.11/s** | Google Vertex AI ($0.12/s) | Runway ($0.15/s) | [Source](https://cloud.google.com/vertex-ai/generative-ai/pricing) (2026-11-27) |
-| `veo-3.1-fast` (Veo 3.1 Fast) | text-to-video | `4k` | **$0.25/s** | Google Vertex AI ($0.25/s) | Fal ($0.30/s) | [Source](https://cloud.google.com/vertex-ai/generative-ai/pricing) (2026-11-27) |
-| `veo-3.1-fast` (Veo 3.1 Fast) | text-to-video | `4k+audio` | **$0.29/s** | Google Vertex AI ($0.30/s) | Fal ($0.35/s) | [Source](https://cloud.google.com/vertex-ai/generative-ai/pricing) (2026-11-27) |
-| `kling-4.0` (Kling 4.0) | text-to-video | `720p` | **$0.135/s** | Kie ($0.1425/s) | Sunra ($0.157/s) | [Source](https://kie.ai/kling-4-0) (2026-11-27) |
-| `kling-4.0` (Kling 4.0) | text-to-video | `1080p` | **$0.20/s** | Kie ($0.2125/s) | Sunra ($0.2355/s) | [Source](https://kie.ai/kling-4-0) (2026-11-27) |
-| `kling-4.0` (Kling 4.0) | reference-video | `720p` | **$0.08/s** | Kie ($0.085/s) | Fal ($0.094/s) | [Source](https://kie.ai/kling-4-0) (2026-11-27) |
-| `kling-4.0` (Kling 4.0) | reference-video | `1080p` | **$0.12/s** | Kie ($0.1275/s) | Fal ($0.141/s) | [Source](https://kie.ai/kling-4-0) (2026-11-27) |
-| `kling-3.0` (Kling 3.0) | text-to-video | `720p` | **$0.09/s** | Runway ($0.09/s) | Runway ($0.09/s) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `kling-3.0` (Kling 3.0) | text-to-video | `720p+audio` | **$0.13/s** | Runway ($0.13/s) | Runway ($0.13/s) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `kling-3.0` (Kling 3.0) | text-to-video | `1080p` | **$0.12/s** | Runway ($0.12/s) | Runway ($0.12/s) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `kling-3.0` (Kling 3.0) | text-to-video | `1080p+audio` | **$0.17/s** | Runway ($0.17/s) | Runway ($0.17/s) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `kling-3.0` (Kling 3.0) | text-to-video | `4k` | **$0.42/s** | Runway ($0.43/s) | Runway ($0.43/s) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `kling-3.0` (Kling 3.0) | text-to-video | `4k+audio` | **$0.42/s** | Runway ($0.43/s) | Runway ($0.43/s) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `wan-3.0` (Wan 3.0) | text-to-video | `480p` | **$0.04/s** | Kie ($0.04/s) | Sunra ($0.05/s) | [Source](https://kie.ai/wan-3-0) (2026-11-27) |
-| `wan-3.0` (Wan 3.0) | text-to-video | `720p` | **$0.07/s** | Kie ($0.08/s) | Sunra ($0.10/s) | [Source](https://kie.ai/wan-3-0) (2026-11-27) |
-| `wan-3.0` (Wan 3.0) | text-to-video | `1080p` | **$0.14/s** | Kie ($0.16/s) | Sunra ($0.20/s) | [Source](https://kie.ai/wan-3-0) (2026-11-27) |
-| `grok-imagine-video-1.5` (Grok Imagine Video 1.5) | text-to-video | `480p` | **$0.04/s** | Fal ($0.08/s) | Higgsfield ($0.1225/s) | [Source](https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video) (2026-11-27) |
-| `grok-imagine-video-1.5` (Grok Imagine Video 1.5) | text-to-video | `720p` | **$0.07/s** | Fal ($0.14/s) | Higgsfield ($0.2205/s) | [Source](https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video) (2026-11-27) |
-| `grok-imagine-video-1.5` (Grok Imagine Video 1.5) | text-to-video | `1080p` | **$0.13/s** | Fal ($0.25/s) | Higgsfield ($0.392/s) | [Source](https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video) (2026-11-27) |
-| `magi-2` (MAGI-2) | text-to-video | `1080p` | **$0.075/s** | Sume ($0.08/s) | Kie ($0.088/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `nano-banana-pro` (Nano Banana Pro) | text-to-image | `1k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.15/img) | [Source](https://kie.ai/nano-banana-pro) (2026-11-27) |
-| `nano-banana-pro` (Nano Banana Pro) | text-to-image | `2k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.15/img) | [Source](https://kie.ai/nano-banana-pro) (2026-11-27) |
-| `nano-banana-pro` (Nano Banana Pro) | text-to-image | `4k` | **$0.08/img** | Kie ($0.12/img) | Fal ($0.30/img) | [Source](https://kie.ai/nano-banana-pro) (2026-11-27) |
-| `nano-banana-2` (Nano Banana 2) | text-to-image | `1k` | **$0.03/img** | Google Gemini API ($0.0336/img) | Fal ($0.08/img) | [Source](https://ai.google.dev/gemini-api/docs/pricing) (2026-11-27) |
-| `nano-banana-2` (Nano Banana 2) | text-to-image | `2k` | **$0.03/img** | Google Gemini API ($0.0504/img) | Fal ($0.12/img) | [Source](https://ai.google.dev/gemini-api/docs/pricing) (2026-11-27) |
-| `nano-banana-2` (Nano Banana 2) | text-to-image | `4k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.16/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-27) |
-| `seedream-5.5` (Seedream 5.5) | text-to-image | `1k` | **$0.0192/img** | Runway ($0.02/img) | Fal ($0.03/img) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `seedream-5.5` (Seedream 5.5) | text-to-image | `1.5k` | **$0.0192/img** | Runway ($0.02/img) | Fal ($0.03/img) | [Source](https://docs.dev.runwayml.com/guides/pricing/) (2026-11-27) |
-| `seedream-5.5` (Seedream 5.5) | text-to-image | `2k` | **$0.0336/img** | Sume ($0.035/img) | Fal ($0.0405/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `360p` | **$0.043/s** | Higgsfield ($0.049/s) | Higgsfield ($0.049/s) | [Source](https://higgsfield.ai/pricing) (2026-11-27) |
-| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `720p` | **$0.071/s** | Higgsfield ($0.147/s) | Higgsfield ($0.147/s) | [Source](https://higgsfield.ai/pricing) (2026-11-27) |
-| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `1080p` | **$0.071/s** | Higgsfield ($0.2205/s) | Higgsfield ($0.2205/s) | [Source](https://higgsfield.ai/pricing) (2026-11-27) |
-| `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `1k` | **$0.02/img** | Fal ($0.2107/img) | Sunra ($0.22/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-27) |
-| `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `2k` | **$0.02/img** | Fal ($0.2211/img) | Sunra ($0.43/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-27) |
-| `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `4k` | **$0.03/img** | Fal ($0.4003/img) | Sunra ($0.72/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-27) |
-| `gpt-image-2.5-sunburst` (GPT Image 2.5 Sunburst) | text-to-image | `1k` | **$0.02/img** | Fal ($0.2107/img) | Sunra ($0.22/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/sunburst/text-to-image) (2026-11-27) |
-| `gpt-image-2.5-sunburst` (GPT Image 2.5 Sunburst) | text-to-image | `2k` | **$0.02/img** | Fal ($0.2211/img) | Sunra ($0.43/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/sunburst/text-to-image) (2026-11-27) |
-| `gpt-image-2.5-sunburst` (GPT Image 2.5 Sunburst) | text-to-image | `4k` | **$0.03/img** | Fal ($0.4003/img) | Sunra ($0.72/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/sunburst/text-to-image) (2026-11-27) |
-| `grok-imagine-image-2.0` (Grok Imagine Image 2.0) | text-to-image | `1k` | **$0.02/img** | Fal ($0.06/img) | Higgsfield ($0.0613/img) | [Source](https://fal.ai/models/xai/grok-imagine-image/v2.0/text-to-image) (2026-11-27) |
-| `grok-imagine-image-2.0` (Grok Imagine Image 2.0) | text-to-image | `2k` | **$0.02/img** | Fal ($0.08/img) | Higgsfield ($0.098/img) | [Source](https://fal.ai/models/xai/grok-imagine-image/v2.0/text-to-image) (2026-11-27) |
-| `minimax-h3` (MiniMax H3) | reference-video | `768p` | **$0.05/s** | Fal ($0.06/s) | Sume ($0.08/s) | [Source](https://fal.ai/models/minimax/h3/reference-to-video) (2026-11-27) |
-| `minimax-h3` (MiniMax H3) | reference-video | `2k` | **$0.08/s** | Fal ($0.13/s) | Higgsfield ($0.196/s) | [Source](https://fal.ai/models/minimax/h3/reference-to-video) (2026-11-27) |
-| `nano-banana` (Nano Banana) | text-to-image | `image` | **$0.03/img** | Sume ($0.0351/img) | Sunra ($0.04/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `nano-banana-2.1` (Nano Banana 2.1) | text-to-image | `1k` | **$0.03/img** | Sume ($0.0336/img) | Sunra ($0.04/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `nano-banana-2.1` (Nano Banana 2.1) | text-to-image | `2k` | **$0.03/img** | Sunra ($0.05/img) | Runway ($0.06/img) | [Source](https://sunra.ai/api/models) (2026-11-27) |
-| `nano-banana-2.1` (Nano Banana 2.1) | text-to-image | `4k` | **$0.04/img** | Sume ($0.1134/img) | Sunra ($0.12/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.0` (Seedance 2.0) | text-to-video | `480p` | **$0.08/s** | Sunra ($0.09/s) | Sunra ($0.09/s) | [Source](https://sunra.ai/api/models) (2026-11-27) |
-| `seedance-2.0` (Seedance 2.0) | text-to-video | `720p` | **$0.15/s** | Sunra ($0.18/s) | Fal ($0.3034/s) | [Source](https://sunra.ai/api/models) (2026-11-27) |
-| `seedance-2.0` (Seedance 2.0) | text-to-video | `1080p` | **$0.40/s** | Sunra ($0.40/s) | Fal ($0.682/s) | [Source](https://sunra.ai/api/models) (2026-11-27) |
-| `seedance-2.0` (Seedance 2.0) | text-to-video | `4k` | **$0.83/s** | Sunra ($0.88/s) | Higgsfield ($1.274/s) | [Source](https://sunra.ai/api/models) (2026-11-27) |
-| `seedance-2.0-fast` (Seedance 2.0 Fast) | text-to-video | `480p` | **$0.05/s** | Sume ($0.0544/s) | Kie ($0.0585/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.0-fast` (Seedance 2.0 Fast) | text-to-video | `720p` | **$0.11/s** | Sume ($0.117/s) | Fal ($0.2419/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.0-mini` (Seedance 2.0 Mini) | text-to-video | `480p` | **$0.03/s** | Sume ($0.0352/s) | Fal ($0.0721/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedance-2.0-mini` (Seedance 2.0 Mini) | text-to-video | `720p` | **$0.05/s** | Sume ($0.0756/s) | Fal ($0.1547/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedream-5.0-pro` (Seedream 5.0 Pro) | text-to-image | `1k` | **$0.04/img** | Sume ($0.0428/img) | Fal ($0.0675/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
-| `seedream-5.0-pro` (Seedream 5.0 Pro) | text-to-image | `1.5k` | **$0.04/img** | Fal ($0.0675/img) | Fal ($0.0675/img) | [Source](https://fal.ai/models/bytedance/seedream/v5/pro/text-to-image) (2026-11-27) |
-| `seedream-5.0-pro` (Seedream 5.0 Pro) | text-to-image | `2k` | **$0.04/img** | Sume ($0.0855/img) | Higgsfield ($0.147/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-27) |
+| `seedance-2.5` (Seedance 2.5) | text-to-video | `480p` | **$0.09/s** | Sume ($0.1028/s) | Fal ($0.2205/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedance-2.5` (Seedance 2.5) | text-to-video | `720p` | **$0.21/s** | Sunra ($0.231/s) | Fal ($0.473/s) | [Source](https://sunra.ai/api) (2026-11-02) |
+| `seedance-2.5` (Seedance 2.5) | text-to-video | `1080p` | **$0.52/s** | Sume ($0.5686/s) | Fal ($1.164/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedance-2.5` (Seedance 2.5) | reference-video | `480p` | **$0.059/s** | Kie ($0.085/s) | Higgsfield ($0.147/s) | [Source](https://kie.ai/blog/seedance-2-5-pricing) (2026-11-02) |
+| `seedance-2.5` (Seedance 2.5) | reference-video | `720p` | **$0.15/s** | Kie ($0.19/s) | Higgsfield ($0.343/s) | [Source](https://kie.ai/blog/seedance-2-5-pricing) (2026-11-02) |
+| `seedance-2.5` (Seedance 2.5) | reference-video | `1080p` | **$0.34/s** | Kie ($0.475/s) | Higgsfield ($0.784/s) | [Source](https://kie.ai/blog/seedance-2-5-pricing) (2026-11-02) |
+| `wan-3.0` (Wan 3.0) | text-to-video | `480p` | **$0.04/s** | Fal ($0.05/s) | Sunra ($0.10/s) | [Source](https://fal.ai/models/alibaba/wan-3.0/text-to-video) (2026-11-02) |
+| `wan-3.0` (Wan 3.0) | text-to-video | `720p` | **$0.07/s** | Higgsfield ($0.0858/s) | Sunra ($0.10/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `wan-3.0` (Wan 3.0) | text-to-video | `1080p` | **$0.14/s** | Fal ($0.20/s) | Sunra ($0.20/s) | [Source](https://fal.ai/models/alibaba/wan-3.0/text-to-video) (2026-11-02) |
+| `grok-imagine-video-1.5` (Grok Imagine Video 1.5) | text-to-video | `480p` | **$0.04/s** | Fal ($0.08/s) | Higgsfield ($0.1225/s) | [Source](https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video) (2026-11-02) |
+| `grok-imagine-video-1.5` (Grok Imagine Video 1.5) | text-to-video | `720p` | **$0.07/s** | Fal ($0.14/s) | Higgsfield ($0.2205/s) | [Source](https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video) (2026-11-02) |
+| `grok-imagine-video-1.5` (Grok Imagine Video 1.5) | text-to-video | `1080p` | **$0.13/s** | Fal ($0.25/s) | Higgsfield ($0.392/s) | [Source](https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video) (2026-11-02) |
+| `nano-banana-pro` (Nano Banana Pro) | text-to-image | `1k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.15/img) | [Source](https://kie.ai/nano-banana-pro) (2026-11-02) |
+| `nano-banana-pro` (Nano Banana Pro) | text-to-image | `2k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.15/img) | [Source](https://kie.ai/nano-banana-pro) (2026-11-02) |
+| `nano-banana-pro` (Nano Banana Pro) | text-to-image | `4k` | **$0.08/img** | Kie ($0.12/img) | Fal ($0.30/img) | [Source](https://kie.ai/nano-banana-pro) (2026-11-02) |
+| `nano-banana-2` (Nano Banana 2) | text-to-image | `1k` | **$0.03/img** | Kie ($0.04/img) | Fal ($0.08/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-02) |
+| `nano-banana-2` (Nano Banana 2) | text-to-image | `2k` | **$0.03/img** | Kie ($0.06/img) | Fal ($0.12/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-02) |
+| `nano-banana-2` (Nano Banana 2) | text-to-image | `4k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.16/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-02) |
+| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `360p` | **$0.043/s** | Higgsfield ($0.049/s) | Higgsfield ($0.049/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `720p` | **$0.071/s** | Higgsfield ($0.147/s) | Higgsfield ($0.147/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `1080p` | **$0.071/s** | Higgsfield ($0.2205/s) | Higgsfield ($0.2205/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `1k` | **$0.02/img** | Fal ($0.2107/img) | Fal ($0.2107/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-02) |
+| `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `2k` | **$0.02/img** | Fal ($0.2211/img) | Fal ($0.2211/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-02) |
+| `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `4k` | **$0.03/img** | Fal ($0.4003/img) | Fal ($0.4003/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-02) |
+| `gpt-image-2.5-sunburst` (GPT Image 2.5 Sunburst) | text-to-image | `1k` | **$0.02/img** | Fal ($0.2107/img) | Fal ($0.2107/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/sunburst/text-to-image) (2026-11-02) |
+| `gpt-image-2.5-sunburst` (GPT Image 2.5 Sunburst) | text-to-image | `2k` | **$0.02/img** | Fal ($0.2211/img) | Fal ($0.2211/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/sunburst/text-to-image) (2026-11-02) |
+| `gpt-image-2.5-sunburst` (GPT Image 2.5 Sunburst) | text-to-image | `4k` | **$0.03/img** | Fal ($0.4003/img) | Fal ($0.4003/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/sunburst/text-to-image) (2026-11-02) |
+| `grok-imagine-image-2.0` (Grok Imagine Image 2.0) | text-to-image | `1k` | **$0.02/img** | Fal ($0.06/img) | Higgsfield ($0.0613/img) | [Source](https://fal.ai/models/xai/grok-imagine-image/v2.0/text-to-image) (2026-11-02) |
+| `grok-imagine-image-2.0` (Grok Imagine Image 2.0) | text-to-image | `2k` | **$0.02/img** | Fal ($0.08/img) | Higgsfield ($0.098/img) | [Source](https://fal.ai/models/xai/grok-imagine-image/v2.0/text-to-image) (2026-11-02) |
+| `minimax-h3` (MiniMax H3) | reference-video | `768p` | **$0.05/s** | Fal ($0.06/s) | Fal ($0.06/s) | [Source](https://fal.ai/models/minimax/h3/reference-to-video) (2026-11-02) |
+| `minimax-h3` (MiniMax H3) | reference-video | `2k` | **$0.08/s** | Fal ($0.13/s) | Higgsfield ($0.196/s) | [Source](https://fal.ai/models/minimax/h3/reference-to-video) (2026-11-02) |
+| `nano-banana` (Nano Banana) | text-to-image | `image` | **$0.03/img** | Sume ($0.039/img) | Sunra ($0.04/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `nano-banana-2.1` (Nano Banana 2.1) | text-to-image | `1k` | **$0.03/img** | Sume ($0.0336/img) | Sunra ($0.04/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `nano-banana-2.1` (Nano Banana 2.1) | text-to-image | `2k` | **$0.03/img** | Sunra ($0.05/img) | Sume ($0.0504/img) | [Source](https://sunra.ai/api/models) (2026-11-02) |
+| `nano-banana-2.1` (Nano Banana 2.1) | text-to-image | `4k` | **$0.04/img** | Sunra ($0.08/img) | Sume ($0.1134/img) | [Source](https://sunra.ai/api/models) (2026-11-02) |
+| `seedance-2.0` (Seedance 2.0) | text-to-video | `480p` | **$0.08/s** | Kie ($0.095/s) | Kie ($0.095/s) | [Source](https://kie.ai/pricing) (2026-11-02) |
+| `seedance-2.0` (Seedance 2.0) | text-to-video | `720p` | **$0.15/s** | Kie ($0.205/s) | Fal ($0.3034/s) | [Source](https://kie.ai/pricing) (2026-11-02) |
+| `seedance-2.0` (Seedance 2.0) | text-to-video | `1080p` | **$0.40/s** | Kie ($0.51/s) | Fal ($0.682/s) | [Source](https://kie.ai/pricing) (2026-11-02) |
+| `seedance-2.0` (Seedance 2.0) | text-to-video | `4k` | **$0.83/s** | Kie ($1.04/s) | Higgsfield ($1.274/s) | [Source](https://kie.ai/pricing) (2026-11-02) |
+| `seedance-2.0-fast` (Seedance 2.0 Fast) | text-to-video | `480p` | **$0.05/s** | Sume ($0.0572/s) | Kie ($0.0585/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedance-2.0-fast` (Seedance 2.0 Fast) | text-to-video | `720p` | **$0.11/s** | Sume ($0.1231/s) | Fal ($0.2419/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedance-2.0-mini` (Seedance 2.0 Mini) | text-to-video | `480p` | **$0.03/s** | Sume ($0.04/s) | Fal ($0.0721/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedance-2.0-mini` (Seedance 2.0 Mini) | text-to-video | `720p` | **$0.05/s** | Sume ($0.08/s) | Fal ($0.1547/s) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedream-5.0-pro` (Seedream 5.0 Pro) | text-to-image | `1k` | **$0.04/img** | Sume ($0.045/img) | Fal ($0.0675/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
+| `seedream-5.0-pro` (Seedream 5.0 Pro) | text-to-image | `1.5k` | **$0.04/img** | Fal ($0.0675/img) | Fal ($0.0675/img) | [Source](https://fal.ai/models/bytedance/seedream/v5/pro/text-to-image) (2026-11-02) |
+| `seedream-5.0-pro` (Seedream 5.0 Pro) | text-to-image | `2k` | **$0.04/img** | Sume ($0.09/img) | Higgsfield ($0.147/img) | [Source](https://www.sume.com/sume-api/pricing) (2026-11-02) |
 <!-- PRICE_TABLE:END -->
 
 ---

@@ -2,11 +2,11 @@
   "source": "https://vidlab.ai/ai-video-api-price-index",
   "csv_url": "https://vidlab.ai/ai-video-api-price-index.csv",
   "currency": "USD",
-  "updated": "2026-11-27",
+  "updated": "2026-11-02",
   "summary": {
-    "models": 23,
-    "providers": 9,
-    "rows": 325
+    "models": 16,
+    "providers": 6,
+    "rows": 162
   },
   "rows": [
     {
@@ -19,7 +19,7 @@
       "usd": 0.09,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -31,7 +31,7 @@
       "usd": 0.147,
       "unit": "per_second",
       "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
-      "checked": "2026-11-27"
+      "checked": "2026-11-01"
     },
     {
       "model": "seedance-2.5",
@@ -42,8 +42,8 @@
       "provider_name": "Fal",
       "usd": 0.2205,
       "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
-      "checked": "2026-11-27"
+      "source": "https://fal.ai/models/bytedance/seedance-2.5/image-to-video",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -54,8 +54,8 @@
       "provider_name": "Kie",
       "usd": 0.14,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -64,10 +64,10 @@
       "setting": "480p",
       "provider": "sunra",
       "provider_name": "Sunra",
-      "usd": 0.1,
+      "usd": 0.1028,
       "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://sunra.ai/api",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -76,22 +76,10 @@
       "setting": "480p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0977,
+      "usd": 0.1028,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -103,7 +91,7 @@
       "usd": 0.21,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -115,7 +103,7 @@
       "usd": 0.343,
       "unit": "per_second",
       "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
-      "checked": "2026-11-27"
+      "checked": "2026-11-01"
     },
     {
       "model": "seedance-2.5",
@@ -126,8 +114,8 @@
       "provider_name": "Fal",
       "usd": 0.473,
       "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
-      "checked": "2026-11-27"
+      "source": "https://fal.ai/models/bytedance/seedance-2.5/image-to-video",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -138,8 +126,8 @@
       "provider_name": "Kie",
       "usd": 0.315,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -148,10 +136,10 @@
       "setting": "720p",
       "provider": "sunra",
       "provider_name": "Sunra",
-      "usd": 0.22,
+      "usd": 0.231,
       "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://sunra.ai/api",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -160,22 +148,10 @@
       "setting": "720p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.2197,
+      "usd": 0.2312,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.3,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -187,7 +163,7 @@
       "usd": 0.52,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -199,7 +175,7 @@
       "usd": 0.784,
       "unit": "per_second",
       "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
-      "checked": "2026-11-27"
+      "checked": "2026-11-01"
     },
     {
       "model": "seedance-2.5",
@@ -210,8 +186,8 @@
       "provider_name": "Fal",
       "usd": 1.164,
       "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
-      "checked": "2026-11-27"
+      "source": "https://fal.ai/models/bytedance/seedance-2.5/image-to-video",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -222,8 +198,8 @@
       "provider_name": "Kie",
       "usd": 0.79,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -232,22 +208,10 @@
       "setting": "1080p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.5402,
+      "usd": 0.5686,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.68,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -259,7 +223,7 @@
       "usd": 0.059,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -271,7 +235,7 @@
       "usd": 0.147,
       "unit": "per_second",
       "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
-      "checked": "2026-11-27"
+      "checked": "2026-11-01"
     },
     {
       "model": "seedance-2.5",
@@ -282,20 +246,8 @@
       "provider_name": "Kie",
       "usd": 0.085,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "card": "reference-video",
-      "setting": "480p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.2205,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/reference-to-video",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -307,7 +259,7 @@
       "usd": 0.15,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -319,7 +271,7 @@
       "usd": 0.343,
       "unit": "per_second",
       "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
-      "checked": "2026-11-27"
+      "checked": "2026-11-01"
     },
     {
       "model": "seedance-2.5",
@@ -330,20 +282,8 @@
       "provider_name": "Kie",
       "usd": 0.19,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.473,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/reference-to-video",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -355,7 +295,7 @@
       "usd": 0.34,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.5",
@@ -367,7 +307,7 @@
       "usd": 0.784,
       "unit": "per_second",
       "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
-      "checked": "2026-11-27"
+      "checked": "2026-11-01"
     },
     {
       "model": "seedance-2.5",
@@ -378,1460 +318,8 @@
       "provider_name": "Kie",
       "usd": 0.475,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5",
-      "name": "Seedance 2.5",
-      "card": "reference-video",
-      "setting": "1080p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 1.164,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/reference-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.085,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.1345,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.0925,
-      "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5-flash",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.185,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.3024,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/flash/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.205,
-      "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5-flash",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "reference-video",
-      "setting": "480p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.053,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "reference-video",
-      "setting": "480p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.0575,
-      "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5-flash",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.109,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.1275,
-      "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-5-flash",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.1857,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/bytedance/seedance-2.5/flash/reference-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.4,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.58,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.6,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.6,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1",
-      "name": "Veo 3.1",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.6,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.15,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.15,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.11,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.15,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.12,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.12,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.15,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.12,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.25,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.3,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.25,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.25,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.29,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.35,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "google-vertex",
-      "provider_name": "Google Vertex AI",
-      "usd": 0.3,
-      "unit": "per_second",
-      "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.3,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.135,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.157,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/kling/v4/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.1425,
-      "unit": "per_second",
-      "source": "https://kie.ai/kling-4-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.157,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.2,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.235,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/kling/v4/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.2125,
-      "unit": "per_second",
-      "source": "https://kie.ai/kling-4-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.2355,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.094,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/kling/v4/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "reference-video",
-      "setting": "720p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.085,
-      "unit": "per_second",
-      "source": "https://kie.ai/kling-4-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "reference-video",
-      "setting": "1080p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.12,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "reference-video",
-      "setting": "1080p",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.141,
-      "unit": "per_second",
-      "source": "https://fal.ai/models/kling/v4/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-4.0",
-      "name": "Kling 4.0",
-      "card": "reference-video",
-      "setting": "1080p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.1275,
-      "unit": "per_second",
-      "source": "https://kie.ai/kling-4-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.09,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.09,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.13,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "720p+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.13,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.12,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.12,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.17,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "1080p+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.17,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.42,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "4k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.43,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.42,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "kling-3.0",
-      "name": "Kling 3.0",
-      "card": "text-to-video",
-      "setting": "4k+audio",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.43,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "magi-2",
-      "name": "MAGI-2",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.075,
-      "unit": "per_second",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "magi-2",
-      "name": "MAGI-2",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.088,
-      "unit": "per_second",
-      "source": "https://kie.ai/magi-2",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "magi-2",
-      "name": "MAGI-2",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "magi-2",
-      "name": "MAGI-2",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.0192,
-      "unit": "per_image",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.03,
-      "unit": "per_image",
-      "source": "https://fal.ai/models/bytedance/seedream/v5.5/text-to-image",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.02,
-      "unit": "per_image",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.02,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.02,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1.5k",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.0192,
-      "unit": "per_image",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1.5k",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.03,
-      "unit": "per_image",
-      "source": "https://fal.ai/models/bytedance/seedream/v5.5/text-to-image",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1.5k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.02,
-      "unit": "per_image",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1.5k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.02,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "1.5k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.02,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "vidlab",
-      "provider_name": "VidLab",
-      "usd": 0.0336,
-      "unit": "per_image",
-      "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "fal",
-      "provider_name": "Fal",
-      "usd": 0.0405,
-      "unit": "per_image",
-      "source": "https://fal.ai/models/bytedance/seedream/v5.5/text-to-image",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.04,
-      "unit": "per_image",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.035,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "seedream-5.5",
-      "name": "Seedream 5.5",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.035,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1843,7 +331,7 @@
       "usd": 0.04,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1867,7 +355,7 @@
       "usd": 0.08,
       "unit": "per_second",
       "source": "https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1879,19 +367,7 @@
       "usd": 0.08,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "grok-imagine-video-1.5",
-      "name": "Grok Imagine Video 1.5",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.1,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1903,7 +379,7 @@
       "usd": 0.07,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1927,7 +403,7 @@
       "usd": 0.14,
       "unit": "per_second",
       "source": "https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1939,19 +415,7 @@
       "usd": 0.14,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "grok-imagine-video-1.5",
-      "name": "Grok Imagine Video 1.5",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.16,
-      "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1963,7 +427,7 @@
       "usd": 0.13,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-video-1.5",
@@ -1987,19 +451,7 @@
       "usd": 0.25,
       "unit": "per_second",
       "source": "https://fal.ai/models/xai/grok-imagine-video/v1.5/text-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "grok-imagine-video-1.5",
-      "name": "Grok Imagine Video 1.5",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.25,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2011,7 +463,7 @@
       "usd": 0.04,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2023,7 +475,7 @@
       "usd": 0.05,
       "unit": "per_second",
       "source": "https://fal.ai/models/alibaba/wan-3.0/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2032,10 +484,10 @@
       "setting": "480p",
       "provider": "sunra",
       "provider_name": "Sunra",
-      "usd": 0.05,
+      "usd": 0.1,
       "unit": "per_second",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2044,34 +496,10 @@
       "setting": "480p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.045,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "wan-3.0",
-      "name": "Wan 3.0",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.04,
-      "unit": "per_second",
-      "source": "https://kie.ai/wan-3-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "wan-3.0",
-      "name": "Wan 3.0",
-      "card": "text-to-video",
-      "setting": "480p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
       "usd": 0.05,
       "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "source": "https://www.sume.com/sume-api/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2083,7 +511,7 @@
       "usd": 0.07,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2107,7 +535,7 @@
       "usd": 0.1,
       "unit": "per_second",
       "source": "https://fal.ai/models/alibaba/wan-3.0/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2119,7 +547,7 @@
       "usd": 0.1,
       "unit": "per_second",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2128,34 +556,10 @@
       "setting": "720p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.09,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "wan-3.0",
-      "name": "Wan 3.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://kie.ai/wan-3-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "wan-3.0",
-      "name": "Wan 3.0",
-      "card": "text-to-video",
-      "setting": "720p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
       "usd": 0.1,
       "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "source": "https://www.sume.com/sume-api/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2167,7 +571,7 @@
       "usd": 0.14,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2179,7 +583,7 @@
       "usd": 0.2,
       "unit": "per_second",
       "source": "https://fal.ai/models/alibaba/wan-3.0/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2191,7 +595,7 @@
       "usd": 0.2,
       "unit": "per_second",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "wan-3.0",
@@ -2200,34 +604,10 @@
       "setting": "1080p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.18,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "wan-3.0",
-      "name": "Wan 3.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "kie",
-      "provider_name": "Kie",
-      "usd": 0.16,
-      "unit": "per_second",
-      "source": "https://kie.ai/wan-3-0",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "wan-3.0",
-      "name": "Wan 3.0",
-      "card": "text-to-video",
-      "setting": "1080p",
-      "provider": "runway-api",
-      "provider_name": "Runway",
       "usd": 0.2,
       "unit": "per_second",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "source": "https://www.sume.com/sume-api/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2239,7 +619,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2263,19 +643,7 @@
       "usd": 0.15,
       "unit": "per_image",
       "source": "https://fal.ai/models/fal-ai/nano-banana-pro",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-pro",
-      "name": "Nano Banana Pro",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "google-gemini",
-      "provider_name": "Google Gemini API",
-      "usd": 0.134,
-      "unit": "per_image",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2287,7 +655,7 @@
       "usd": 0.09,
       "unit": "per_image",
       "source": "https://kie.ai/nano-banana-pro",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2296,10 +664,10 @@
       "setting": "1k",
       "provider": "sunra",
       "provider_name": "Sunra",
-      "usd": 0.14,
+      "usd": 0.1344,
       "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://sunra.ai/blog/introducing-sunra-mcp",
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2308,10 +676,10 @@
       "setting": "1k",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.1215,
+      "usd": 0.135,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2323,7 +691,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2347,19 +715,7 @@
       "usd": 0.15,
       "unit": "per_image",
       "source": "https://fal.ai/models/fal-ai/nano-banana-pro",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-pro",
-      "name": "Nano Banana Pro",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "google-gemini",
-      "provider_name": "Google Gemini API",
-      "usd": 0.134,
-      "unit": "per_image",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2371,19 +727,7 @@
       "usd": 0.09,
       "unit": "per_image",
       "source": "https://kie.ai/nano-banana-pro",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-pro",
-      "name": "Nano Banana Pro",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.14,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2392,10 +736,10 @@
       "setting": "2k",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.1215,
+      "usd": 0.135,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2407,7 +751,7 @@
       "usd": 0.08,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2431,19 +775,7 @@
       "usd": 0.3,
       "unit": "per_image",
       "source": "https://fal.ai/models/fal-ai/nano-banana-pro",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-pro",
-      "name": "Nano Banana Pro",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "google-gemini",
-      "provider_name": "Google Gemini API",
-      "usd": 0.24,
-      "unit": "per_image",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2455,19 +787,7 @@
       "usd": 0.12,
       "unit": "per_image",
       "source": "https://kie.ai/nano-banana-pro",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-pro",
-      "name": "Nano Banana Pro",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.24,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-pro",
@@ -2476,10 +796,10 @@
       "setting": "4k",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.216,
+      "usd": 0.24,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2491,7 +811,7 @@
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2515,7 +835,7 @@
       "usd": 0.08,
       "unit": "per_image",
       "source": "https://fal.ai/models/fal-ai/nano-banana-2",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2527,7 +847,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://kie.ai/nano-banana-2",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2536,22 +856,10 @@
       "setting": "1k",
       "provider": "sunra",
       "provider_name": "Sunra",
-      "usd": 0.07,
+      "usd": 0.0672,
       "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2",
-      "name": "Nano Banana 2",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "google-gemini",
-      "provider_name": "Google Gemini API",
-      "usd": 0.0336,
-      "unit": "per_image",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked": "2026-11-27"
+      "source": "https://sunra.ai/blog/introducing-sunra-mcp",
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2563,7 +871,7 @@
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2587,7 +895,7 @@
       "usd": 0.12,
       "unit": "per_image",
       "source": "https://fal.ai/models/fal-ai/nano-banana-2",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2599,31 +907,7 @@
       "usd": 0.06,
       "unit": "per_image",
       "source": "https://kie.ai/nano-banana-2",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2",
-      "name": "Nano Banana 2",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.11,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2",
-      "name": "Nano Banana 2",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "google-gemini",
-      "provider_name": "Google Gemini API",
-      "usd": 0.0504,
-      "unit": "per_image",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2635,7 +919,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2659,7 +943,7 @@
       "usd": 0.16,
       "unit": "per_image",
       "source": "https://fal.ai/models/fal-ai/nano-banana-2",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2",
@@ -2671,31 +955,7 @@
       "usd": 0.09,
       "unit": "per_image",
       "source": "https://kie.ai/nano-banana-2",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2",
-      "name": "Nano Banana 2",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.15,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2",
-      "name": "Nano Banana 2",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "google-gemini",
-      "provider_name": "Google Gemini API",
-      "usd": 0.113,
-      "unit": "per_image",
-      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-image-2.0",
@@ -2707,7 +967,7 @@
       "usd": 0.02,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-image-2.0",
@@ -2742,8 +1002,8 @@
       "provider_name": "Sunra",
       "usd": 0.06,
       "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://sunra.ai/blog/introducing-sunra-mcp",
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-image-2.0",
@@ -2755,7 +1015,7 @@
       "usd": 0.02,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "grok-imagine-image-2.0",
@@ -2782,18 +1042,6 @@
       "checked": "2026-11-02"
     },
     {
-      "model": "grok-imagine-image-2.0",
-      "name": "Grok Imagine Image 2.0",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.08,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
       "model": "seedance-2.0",
       "name": "Seedance 2.0",
       "card": "text-to-video",
@@ -2803,19 +1051,19 @@
       "usd": 0.08,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
       "name": "Seedance 2.0",
       "card": "text-to-video",
       "setting": "480p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.09,
+      "provider": "kie",
+      "provider_name": "Kie",
+      "usd": 0.095,
       "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
@@ -2827,7 +1075,7 @@
       "usd": 0.15,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
@@ -2851,19 +1099,19 @@
       "usd": 0.3034,
       "unit": "per_second",
       "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
       "name": "Seedance 2.0",
       "card": "text-to-video",
       "setting": "720p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.18,
+      "provider": "kie",
+      "provider_name": "Kie",
+      "usd": 0.205,
       "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
@@ -2875,7 +1123,7 @@
       "usd": 0.4,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
@@ -2899,19 +1147,19 @@
       "usd": 0.682,
       "unit": "per_second",
       "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
       "name": "Seedance 2.0",
       "card": "text-to-video",
       "setting": "1080p",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.4,
+      "provider": "kie",
+      "provider_name": "Kie",
+      "usd": 0.51,
       "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
@@ -2923,7 +1171,7 @@
       "usd": 0.83,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0",
@@ -2942,12 +1190,12 @@
       "name": "Seedance 2.0",
       "card": "text-to-video",
       "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.88,
+      "provider": "kie",
+      "provider_name": "Kie",
+      "usd": 1.04,
       "unit": "per_second",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -2959,7 +1207,7 @@
       "usd": 0.05,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -2970,8 +1218,8 @@
       "provider_name": "Kie",
       "usd": 0.0585,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-0",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -2980,10 +1228,10 @@
       "setting": "480p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0544,
+      "usd": 0.0572,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -2995,7 +1243,7 @@
       "usd": 0.11,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -3019,7 +1267,7 @@
       "usd": 0.2419,
       "unit": "per_second",
       "source": "https://fal.ai/models/bytedance/seedance-2.0/fast/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -3030,8 +1278,8 @@
       "provider_name": "Kie",
       "usd": 0.124,
       "unit": "per_second",
-      "source": "https://kie.ai/seedance-2-0",
-      "checked": "2026-11-27"
+      "source": "https://kie.ai/pricing",
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-fast",
@@ -3040,10 +1288,10 @@
       "setting": "720p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.117,
+      "usd": 0.1231,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-mini",
@@ -3055,7 +1303,7 @@
       "usd": 0.03,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-mini",
@@ -3079,7 +1327,7 @@
       "usd": 0.0721,
       "unit": "per_second",
       "source": "https://fal.ai/models/bytedance/seedance-2.0/mini/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-mini",
@@ -3088,10 +1336,10 @@
       "setting": "480p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0352,
+      "usd": 0.04,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-mini",
@@ -3103,7 +1351,7 @@
       "usd": 0.05,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-mini",
@@ -3127,7 +1375,7 @@
       "usd": 0.1547,
       "unit": "per_second",
       "source": "https://fal.ai/models/bytedance/seedance-2.0/mini/text-to-video",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedance-2.0-mini",
@@ -3136,10 +1384,10 @@
       "setting": "720p",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0756,
+      "usd": 0.08,
       "unit": "per_second",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "minimax-h3",
@@ -3151,7 +1399,7 @@
       "usd": 0.05,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "minimax-h3",
@@ -3163,19 +1411,7 @@
       "usd": 0.06,
       "unit": "per_second",
       "source": "https://fal.ai/models/minimax/h3/reference-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "minimax-h3",
-      "name": "MiniMax H3",
-      "card": "reference-video",
-      "setting": "768p",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.08,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "minimax-h3",
@@ -3187,7 +1423,7 @@
       "usd": 0.08,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "minimax-h3",
@@ -3211,19 +1447,7 @@
       "usd": 0.13,
       "unit": "per_second",
       "source": "https://fal.ai/models/minimax/h3/reference-to-video",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "minimax-h3",
-      "name": "MiniMax H3",
-      "card": "reference-video",
-      "setting": "2k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.13,
-      "unit": "per_second",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana",
@@ -3235,7 +1459,7 @@
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana",
@@ -3259,7 +1483,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana",
@@ -3268,10 +1492,10 @@
       "setting": "image",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0351,
+      "usd": 0.039,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3283,7 +1507,7 @@
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3295,19 +1519,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2.1",
-      "name": "Nano Banana 2.1",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.04,
-      "unit": "per_image",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3319,7 +1531,7 @@
       "usd": 0.0336,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3331,7 +1543,7 @@
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3343,19 +1555,7 @@
       "usd": 0.05,
       "unit": "per_image",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2.1",
-      "name": "Nano Banana 2.1",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.06,
-      "unit": "per_image",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3367,7 +1567,7 @@
       "usd": 0.0504,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3379,7 +1579,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3388,22 +1588,10 @@
       "setting": "4k",
       "provider": "sunra",
       "provider_name": "Sunra",
-      "usd": 0.12,
+      "usd": 0.08,
       "unit": "per_image",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "nano-banana-2.1",
-      "name": "Nano Banana 2.1",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "runway-api",
-      "provider_name": "Runway",
-      "usd": 0.12,
-      "unit": "per_image",
-      "source": "https://docs.dev.runwayml.com/guides/pricing/",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "nano-banana-2.1",
@@ -3415,7 +1603,7 @@
       "usd": 0.1134,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3427,7 +1615,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3439,7 +1627,7 @@
       "usd": 0.0675,
       "unit": "per_image",
       "source": "https://fal.ai/models/bytedance/seedream/v5/pro/text-to-image",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3451,7 +1639,7 @@
       "usd": 0.045,
       "unit": "per_image",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3460,10 +1648,10 @@
       "setting": "1k",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0428,
+      "usd": 0.045,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3475,7 +1663,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3487,7 +1675,7 @@
       "usd": 0.0675,
       "unit": "per_image",
       "source": "https://fal.ai/models/bytedance/seedream/v5/pro/text-to-image",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3499,7 +1687,7 @@
       "usd": 0.04,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3523,7 +1711,7 @@
       "usd": 0.135,
       "unit": "per_image",
       "source": "https://fal.ai/models/bytedance/seedream/v5/pro/text-to-image",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3535,7 +1723,7 @@
       "usd": 0.09,
       "unit": "per_image",
       "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "seedream-5.0-pro",
@@ -3544,10 +1732,10 @@
       "setting": "2k",
       "provider": "sume",
       "provider_name": "Sume",
-      "usd": 0.0855,
+      "usd": 0.09,
       "unit": "per_image",
       "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-sunburst",
@@ -3559,7 +1747,7 @@
       "usd": 0.02,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-sunburst",
@@ -3577,37 +1765,13 @@
       "model": "gpt-image-2.5-sunburst",
       "name": "GPT Image 2.5 Sunburst",
       "card": "text-to-image",
-      "setting": "1k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.21072,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-sunburst",
-      "name": "GPT Image 2.5 Sunburst",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.22,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-sunburst",
-      "name": "GPT Image 2.5 Sunburst",
-      "card": "text-to-image",
       "setting": "2k",
       "provider": "vidlab",
       "provider_name": "VidLab",
       "usd": 0.02,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-sunburst",
@@ -3625,37 +1789,13 @@
       "model": "gpt-image-2.5-sunburst",
       "name": "GPT Image 2.5 Sunburst",
       "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.39306,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-sunburst",
-      "name": "GPT Image 2.5 Sunburst",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.43,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-sunburst",
-      "name": "GPT Image 2.5 Sunburst",
-      "card": "text-to-image",
       "setting": "4k",
       "provider": "vidlab",
       "provider_name": "VidLab",
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-sunburst",
@@ -3670,30 +1810,6 @@
       "checked": "2026-11-02"
     },
     {
-      "model": "gpt-image-2.5-sunburst",
-      "name": "GPT Image 2.5 Sunburst",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.71157,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-sunburst",
-      "name": "GPT Image 2.5 Sunburst",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.72,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
       "model": "gpt-image-2.5-flare",
       "name": "GPT Image 2.5 Flare",
       "card": "text-to-image",
@@ -3703,7 +1819,7 @@
       "usd": 0.02,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-flare",
@@ -3721,37 +1837,13 @@
       "model": "gpt-image-2.5-flare",
       "name": "GPT Image 2.5 Flare",
       "card": "text-to-image",
-      "setting": "1k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.21072,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-flare",
-      "name": "GPT Image 2.5 Flare",
-      "card": "text-to-image",
-      "setting": "1k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.22,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-flare",
-      "name": "GPT Image 2.5 Flare",
-      "card": "text-to-image",
       "setting": "2k",
       "provider": "vidlab",
       "provider_name": "VidLab",
       "usd": 0.02,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-flare",
@@ -3769,37 +1861,13 @@
       "model": "gpt-image-2.5-flare",
       "name": "GPT Image 2.5 Flare",
       "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.39306,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-flare",
-      "name": "GPT Image 2.5 Flare",
-      "card": "text-to-image",
-      "setting": "2k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.43,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-flare",
-      "name": "GPT Image 2.5 Flare",
-      "card": "text-to-image",
       "setting": "4k",
       "provider": "vidlab",
       "provider_name": "VidLab",
       "usd": 0.03,
       "unit": "per_image",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gpt-image-2.5-flare",
@@ -3812,30 +1880,6 @@
       "unit": "per_image",
       "source": "https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image",
       "checked": "2026-11-02"
-    },
-    {
-      "model": "gpt-image-2.5-flare",
-      "name": "GPT Image 2.5 Flare",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "sume",
-      "provider_name": "Sume",
-      "usd": 0.71157,
-      "unit": "per_image",
-      "source": "https://www.sume.com/sume-api/pricing",
-      "checked": "2026-11-27"
-    },
-    {
-      "model": "gpt-image-2.5-flare",
-      "name": "GPT Image 2.5 Flare",
-      "card": "text-to-image",
-      "setting": "4k",
-      "provider": "sunra",
-      "provider_name": "Sunra",
-      "usd": 0.72,
-      "unit": "per_image",
-      "source": "https://sunra.ai/api/models",
-      "checked": "2026-11-27"
     },
     {
       "model": "gemini-omni-1.1-flash",
@@ -3847,7 +1891,7 @@
       "usd": 0.043,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gemini-omni-1.1-flash",
@@ -3871,7 +1915,7 @@
       "usd": 0.071,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gemini-omni-1.1-flash",
@@ -3895,7 +1939,7 @@
       "usd": 0.071,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
-      "checked": "2026-11-27"
+      "checked": "2026-11-02"
     },
     {
       "model": "gemini-omni-1.1-flash",
