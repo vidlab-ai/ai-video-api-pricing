@@ -1888,7 +1888,7 @@
       "setting": "360p",
       "provider": "vidlab",
       "provider_name": "VidLab",
-      "usd": 0.043,
+      "usd": 0.025,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
       "checked": "2026-11-02"
@@ -1912,7 +1912,7 @@
       "setting": "720p",
       "provider": "vidlab",
       "provider_name": "VidLab",
-      "usd": 0.071,
+      "usd": 0.052,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
       "checked": "2026-11-02"
@@ -1936,7 +1936,7 @@
       "setting": "1080p",
       "provider": "vidlab",
       "provider_name": "VidLab",
-      "usd": 0.071,
+      "usd": 0.058,
       "unit": "per_second",
       "source": "https://vidlab.ai/pricing",
       "checked": "2026-11-02"

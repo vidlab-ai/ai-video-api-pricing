@@ -155,9 +155,9 @@ gpt-image-2.5-flare,GPT Image 2.5 Flare,text-to-image,2k,vidlab,VidLab,0.02,per_
 gpt-image-2.5-flare,GPT Image 2.5 Flare,text-to-image,2k,fal,Fal,0.2211,per_image,https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image,2026-11-02
 gpt-image-2.5-flare,GPT Image 2.5 Flare,text-to-image,4k,vidlab,VidLab,0.03,per_image,https://vidlab.ai/pricing,2026-11-02
 gpt-image-2.5-flare,GPT Image 2.5 Flare,text-to-image,4k,fal,Fal,0.40026,per_image,https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image,2026-11-02
-gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,360p,vidlab,VidLab,0.043,per_second,https://vidlab.ai/pricing,2026-11-02
+gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,360p,vidlab,VidLab,0.025,per_second,https://vidlab.ai/pricing,2026-11-02
 gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,360p,higgsfield,Higgsfield,0.049,per_second,https://higgsfield.ai/pricing,2026-11-01
-gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,720p,vidlab,VidLab,0.071,per_second,https://vidlab.ai/pricing,2026-11-02
+gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,720p,vidlab,VidLab,0.052,per_second,https://vidlab.ai/pricing,2026-11-02
 gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,720p,higgsfield,Higgsfield,0.147,per_second,https://higgsfield.ai/pricing,2026-11-01
-gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,1080p,vidlab,VidLab,0.071,per_second,https://vidlab.ai/pricing,2026-11-02
+gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,1080p,vidlab,VidLab,0.058,per_second,https://vidlab.ai/pricing,2026-11-02
 gemini-omni-1.1-flash,Gemini Omni 1.1 Flash,text-to-video,1080p,higgsfield,Higgsfield,0.2205,per_second,https://higgsfield.ai/pricing,2026-11-01

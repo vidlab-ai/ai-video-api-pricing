@@ -81,9 +81,9 @@ _Last synced: **2026-11-02** · 16 models · 6 platforms · 162 verified price p
 | `nano-banana-2` (Nano Banana 2) | text-to-image | `1k` | **$0.03/img** | Kie ($0.04/img) | Fal ($0.08/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-02) |
 | `nano-banana-2` (Nano Banana 2) | text-to-image | `2k` | **$0.03/img** | Kie ($0.06/img) | Fal ($0.12/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-02) |
 | `nano-banana-2` (Nano Banana 2) | text-to-image | `4k` | **$0.04/img** | Kie ($0.09/img) | Fal ($0.16/img) | [Source](https://kie.ai/nano-banana-2) (2026-11-02) |
-| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `360p` | **$0.043/s** | Higgsfield ($0.049/s) | Higgsfield ($0.049/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
-| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `720p` | **$0.071/s** | Higgsfield ($0.147/s) | Higgsfield ($0.147/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
-| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `1080p` | **$0.071/s** | Higgsfield ($0.2205/s) | Higgsfield ($0.2205/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `360p` | **$0.025/s** | Higgsfield ($0.049/s) | Higgsfield ($0.049/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `720p` | **$0.052/s** | Higgsfield ($0.147/s) | Higgsfield ($0.147/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
+| `gemini-omni-1.1-flash` (Gemini Omni 1.1 Flash) | text-to-video | `1080p` | **$0.058/s** | Higgsfield ($0.2205/s) | Higgsfield ($0.2205/s) | [Source](https://higgsfield.ai/pricing) (2026-11-02) |
 | `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `1k` | **$0.02/img** | Fal ($0.2107/img) | Fal ($0.2107/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-02) |
 | `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `2k` | **$0.02/img** | Fal ($0.2211/img) | Fal ($0.2211/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-02) |
 | `gpt-image-2.5-flare` (GPT Image 2.5 Flare) | text-to-image | `4k` | **$0.03/img** | Fal ($0.4003/img) | Fal ($0.4003/img) | [Source](https://fal.ai/models/openai/gpt-image-2.5/flare/text-to-image) (2026-11-02) |
